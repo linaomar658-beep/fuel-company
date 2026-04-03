@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فرصة استثمارية | شركة وقود ظفار الحيوي</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+            }
+        }
+        .flow-step {
+            transition: all 0.3s ease-in-out;
+        }
+        .flow-step:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .stat-card {
+             background-color: rgba(255, 255, 255, 0.1);
+             backdrop-filter: blur(10px);
+             border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <main class="container mx-auto p-4 md:p-8">
+
+        <!-- الخلفية الآن هي تدرج لوني سادة واحترافي -->
+        <header class="text-center py-12 rounded-2xl shadow-lg" style="background: linear-gradient(rgba(0, 122, 122, 0.7), rgba(0, 57, 57, 0.8));">
+            <h1 class="text-4xl md:text-6xl font-black text-white mb-4">من نفايات ظفار إلى طاقة المستقبل</h1>
+            <p class="text-lg md:text-xl text-gray-200 max-w-3xl mx-auto">نحول مخلفات جوز الهند إلى إيثانول حيوي نقي، مقدمين فرصة استثمارية بعائد سريع وأثر بيئي إيجابي يتوافق مع رؤية عُمان 2040.</p>
+        </header>
+
+        <section id="kpis" class="py-12">
+             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-teal-500">
+                    <p class="text-5xl font-bold text-teal-600">7,000</p>
+                    <h3 class="text-xl font-bold mt-2">طن من المخلفات سنوياً</h3>
+                    <p class="text-gray-600 mt-1">مادة خام وفيرة ومستدامة من 180 ألف نخلة في ظفار.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-amber-500">
+                    <p class="text-5xl font-bold text-amber-600">50,500</p>
+                    <h3 class="text-xl font-bold mt-2">ريال عُماني</h3>
+                    <p class="text-gray-600 mt-1">التمويل المطلوب للانتقال من المختبر إلى الإنتاج التجاري.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-emerald-500">
+                    <p class="text-5xl font-bold text-emerald-600">~65,000</p>
+                    <h3 class="text-xl font-bold mt-2">ريال عُماني</h3>
+                    <p class="text-gray-600 mt-1">الإيرادات السنوية المتوقعة مع استرداد رأس المال في السنة الأولى.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="problem-solution" class="py-12">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold">المشكلة والفرصة: قصة من أرض ظفار</h2>
+                <p class="mt-4 max-w-2xl mx-auto text-gray-600">كل مشكلة بيئية هي فرصة اقتصادية غير مستغلة. مشروعنا يحول تحدي تراكم المخلفات إلى حل مربح ومستدام.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-red-50 p-8 rounded-lg border-l-4 border-red-500">
+                    <h3 class="text-2xl font-bold text-red-800 mb-4">التحدي البيئي القائم</h3>
+                    <ul class="space-y-3 text-red-700">
+                        <li class="flex items-start"><span class="text-2xl mr-3">🔥</span><div><strong>التلوث والكوارث:</strong> الاحتراق التقليدي للمخلفات يطلق غاز الكربون وقد يسبب حرائق خطرة.</div></li>
+                        <li class="flex items-start"><span class="text-2xl mr-3">📉</span><div><strong>التأثير على السياحة:</strong> تراكم النفايات يضر بالمنظر الجمالي لمحافظة ظفار، خاصة في المواسم السياحية.</div></li>
+                    </ul>
+                </div>
+                <div class="bg-emerald-50 p-8 rounded-lg border-l-4 border-emerald-500">
+                    <h3 class="text-2xl font-bold text-emerald-800 mb-4">الحل الاقتصادي المستدام</h3>
+                    <ul class="space-y-3 text-emerald-700">
+                        <li class="flex items-start"><span class="text-2xl mr-3">💧</span><div><strong>منتج عالي القيمة:</strong> نحول المخلفات إلى إيثانول حيوي نقي مطلوب في قطاعات النقل والسياحة.</div></li>
+                        <li class="flex items-start"><span class="text-2xl mr-3">🌱</span><div><strong>الأثر الاجتماعي:</strong> نحفز الزراعة ونخلق فرص عمل جديدة، مما يعزز الاقتصاد المحلي.</div></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="process" class="py-12">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold">رحلة التحويل: من قشور جوز الهند إلى وقود نقي</h2>
+                <p class="mt-4 max-w-2xl mx-auto text-gray-600">عمليتنا الإنتاجية مثبتة علمياً في مختبرات بلدية ظفار، وهي جاهزة للتوسع. كل كيلوغرام من المخلفات ينتج ما يصل إلى 300 مل من الإيثانول.</p>
+            </div>
+             <div class="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-0">
+                <div class="flow-step bg-white p-6 rounded-lg shadow-md text-center w-full md:w-1/4">
+                    <p class="text-4xl mb-2">🥥</p>
+                    <h4 class="font-bold text-lg">1. تجميع المادة الخام</h4>
+                    <p class="text-sm text-gray-600">جمع مخلفات جوز الهند من المزارع المحلية في ظفار.</p>
+                </div>
+                <div class="text-3xl font-bold text-gray-300 transform md:rotate-0 rotate-90">➔</div>
+                <div class="flow-step bg-white p-6 rounded-lg shadow-md text-center w-full md:w-1/4">
+                    <p class="text-4xl mb-2">🔬</p>
+                    <h4 class="font-bold text-lg">2. المعالجة والتحويل</h4>
+                    <p class="text-sm text-gray-600">تطبيق العملية الكيميائية المثبتة لاستخلاص الإيثانول.</p>
+                </div>
+                <div class="text-3xl font-bold text-gray-300 transform md:rotate-0 rotate-90">➔</div>
+                <div class="flow-step bg-white p-6 rounded-lg shadow-md text-center w-full md:w-1/4">
+                     <p class="text-4xl mb-2">💧</p>
+                    <h4 class="font-bold text-lg">3. التنقية والتكرير</h4>
+                    <p class="text-sm text-gray-600">إنتاج إيثانول حيوي نقي مطابق للمواصفات القياسية.</p>
+                </div>
+                 <div class="text-3xl font-bold text-gray-300 transform md:rotate-0 rotate-90">➔</div>
+                <div class="flow-step bg-white p-6 rounded-lg shadow-md text-center w-full md:w-1/4">
+                    <p class="text-4xl mb-2">🚚</p>
+                    <h4 class="font-bold text-lg">4. التوزيع للسوق</h4>
+                    <p class="text-sm text-gray-600">توفير الوقود للفنادق وشركات النقل المستهدفة.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="financials" class="py-12 bg-gray-100 rounded-2xl">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-4">تفاصيل الاستثمار: كيف سيتم استخدام مبلغ 50,500 ر.ع؟</h2>
+                    <p class="text-gray-600 mb-6">كل ريال من هذا التمويل موجه نحو بناء أصول رأسمالية تضمن التشغيل الفعال والآمن للمصنع. الخطة المالية مصممة لتقليل المخاطر وتحقيق أقصى قدر من الكفاءة الإنتاجية منذ اليوم الأول.</p>
+                     <ul class="space-y-2">
+                        <!-- تم التأكد من تنسيق قائمة المصروفات لمنع تداخل النص مع الألوان -->
+                        <li class="flex items-start justify-between p-2 bg-white rounded">
+                            <span class="flex-grow ml-4">🏭 بناء وتجهيز الموقع</span> 
+                            <span class="font-bold flex-shrink-0 whitespace-nowrap">20,000 ر.ع</span>
+                        </li>
+                        <li class="flex items-start justify-between p-2 bg-gray-50 rounded">
+                            <span class="flex-grow ml-4">🛠️ معدات حديثة ومتطورة</span> 
+                            <span class="font-bold flex-shrink-0 whitespace-nowrap">10,000 ر.ع</span>
+                        </li>
+                        <li class="flex items-start justify-between p-2 bg-white rounded">
+                            <span class="flex-grow ml-4">🎓 الدورات والتدريبات</span> 
+                            <span class="font-bold flex-shrink-0 whitespace-nowrap">10,000 ر.ع</span>
+                        </li>
+                        <li class="flex items-start justify-between p-2 bg-gray-50 rounded">
+                            <span class="flex-grow ml-4">👥 العمالة (الفترة الأولية)</span> 
+                            <span class="font-bold flex-shrink-0 whitespace-nowrap">5,000 ر.ع</span>
+                        </li>
+                        <li class="flex items-start justify-between p-2 bg-white rounded">
+                            <span class="flex-grow ml-4">📜 الاستشارات والتراخيص</span> 
+                            <span class="font-bold flex-shrink-0 whitespace-nowrap">5,000 ر.ع</span>
+                        </li>
+                        <li class="flex items-start justify-between p-2 bg-gray-50 rounded">
+                            <span class="flex-grow ml-4">📢 دعاية وإعلان (B2B)</span> 
+                            <span class="font-bold flex-shrink-0 whitespace-nowrap">500 ر.ع</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="chart-container">
+                        <canvas id="fundingChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="roi" class="py-12">
+             <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold">العائد على الاستثمار: أرقام واضحة لمستقبل واعد</h2>
+                <p class="mt-4 max-w-2xl mx-auto text-gray-600">توضح توقعاتنا المالية أن المشروع لا يغطي تكاليفه بسرعة فحسب، بل يبدأ في تحقيق أرباح مجدية في السنة الأولى، مما يجعله فرصة استثمارية جذابة ذات مخاطر منخفضة.</p>
+            </div>
+            <div class="chart-container">
+                <canvas id="roiChart"></canvas>
+            </div>
+        </section>
+
+        <footer class="text-center py-12 mt-12 bg-teal-800 text-white rounded-2xl">
+            <h2 class="text-3xl font-bold">هل أنت مستعد لتكون جزءاً من مستقبل الطاقة في عُمان؟</h2>
+            <p class="mt-4 max-w-xl mx-auto">نحن نبحث عن شركاء يؤمنون بالاستدامة والابتكار. تواصل مع فريقنا اليوم لمناقشة التفاصيل.</p>
+            <div class="mt-8 flex flex-wrap justify-center items-start gap-6 md:gap-12">
+                 <!-- ليـنة أحمد علي ريرعمر (CEO) - تم التعديل -->
+                 <div class="w-full sm:w-auto text-center">
+                    <p class="font-bold text-xl">ليـنة أحمد علي ريرعمر</p>
+                    <p class="text-sm text-teal-200">الرئيس التنفيذي (CEO)</p>
+                </div>
+                 <!-- رفيدة رشاد المجيدي (مديرة التسويق) -->
+                 <div class="w-full sm:w-auto text-center">
+                    <p class="font-bold text-xl">رفيدة رشاد المجيدي</p>
+                    <p class="text-sm text-teal-200">مديرة التسويق</p>
+                </div>
+                 <!-- هنادي محمد الناشر (مديرة إدارة شؤون المخاطر) -->
+                 <div class="w-full sm:w-auto text-center">
+                    <p class="font-bold text-xl">هنادي محمد الناشر</p>
+                    <p class="text-sm text-teal-200">مديرة إدارة شؤون المخاطر</p>
+                </div>
+                <!-- سهى مسلم العوائد (مديرة المبيعات) -->
+                 <div class="w-full sm:w-auto text-center">
+                    <p class="font-bold text-xl">سهى مسلم العوائد</p>
+                    <p class="text-sm text-teal-200">مديرة المبيعات</p>
+                </div>
+            </div>
+             <p class="mt-8 text-white font-semibold text-lg">للتواصل: fuelcompanyom@gmail.com</p>
+        </footer>
+
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            
+            const wrapLabel = (label, maxLength = 16) => {
+                const words = label.split(' ');
+                let lines = [];
+                let currentLine = '';
+                words.forEach(word => {
+                    if ((currentLine + ' ' + word).length > maxLength) {
+                        lines.push(currentLine.trim());
+                        currentLine = word;
+                    } else {
+                        currentLine += ' ' + word;
+                    }
+                });
+                lines.push(currentLine.trim());
+                return lines;
+            };
+
+            const tooltipTitleCallback = (tooltipItems) => {
+                const item = tooltipItems[0];
+                let label = item.chart.data.labels[item.dataIndex];
+                if (Array.isArray(label)) {
+                    return label.join(' ');
+                } else {
+                    return label;
+                }
+            };
+            
+            const fundingData = {
+                labels: [
+                    wrapLabel('بناء وتجهيز الموقع'),
+                    wrapLabel('معدات حديثة ومتطورة'),
+                    wrapLabel('الدورات والتدريبات'),
+                    wrapLabel('العمالة'),
+                    wrapLabel('الاستشارات والتراخيص'),
+                    wrapLabel('دعاية وإعلان'),
+                ],
+                datasets: [{
+                    label: 'توزيع التمويل',
+                    data: [20000, 10000, 10000, 5000, 5000, 500],
+                    backgroundColor: [
+                        '#05668D',
+                        '#00A896',
+                        '#02C39A',
+                        '#66D7D1',
+                        '#F0F3BD',
+                        '#FFC300',
+                    ],
+                    hoverOffset: 4
+                }]
+            };
+
+            const fundingConfig = {
+                type: 'doughnut',
+                data: fundingData,
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'top',
+                             labels: {
+                                font: {
+                                    family: 'Tajawal'
+                                }
+                            }
+                        },
+                        tooltip: {
+                            callbacks: {
+                                title: tooltipTitleCallback
+                            },
+                             bodyFont: {
+                                family: 'Tajawal'
+                            },
+                            titleFont: {
+                                family: 'Tajawal'
+                            }
+                        }
+                    }
+                },
+            };
+
+            const fundingCtx = document.getElementById('fundingChart').getContext('2d');
+            new Chart(fundingCtx, fundingConfig);
+
+            const roiData = {
+                labels: [wrapLabel('الاستثمار الأولي'), wrapLabel('الإيرادات السنوية المتوقعة (متوسط)')],
+                datasets: [{
+                    label: 'العائد المالي (بالريال العُماني)',
+                    data: [50500, (50000 + 65000) / 2],
+                     backgroundColor: [
+                        'rgba(255, 99, 132, 0.6)',
+                        'rgba(75, 192, 192, 0.6)',
+                    ],
+                    borderColor: [
+                        'rgba(255, 99, 132, 1)',
+                        'rgba(75, 192, 192, 1)',
+                    ],
+                    borderWidth: 1
+                }]
+            };
+
+            const roiConfig = {
+                type: 'bar',
+                data: roiData,
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            ticks: {
+                                callback: function(value) {
+                                    return value.toLocaleString() + ' ر.ع';
+                                },
+                                font: {
+                                    family: 'Tajawal'
+                                }
+                            }
+                        },
+                        x: {
+                             ticks: {
+                                font: {
+                                    family: 'Tajawal'
+                                }
+                            }
+                        }
+                    },
+                    plugins: {
+                        legend: {
+                           display: false
+                        },
+                         tooltip: {
+                            callbacks: {
+                                title: tooltipTitleCallback,
+                                label: function(context) {
+                                    let label = context.dataset.label || '';
+                                    if (label) {
+                                        label += ': ';
+                                    }
+                                    if (context.parsed.y !== null) {
+                                        label += context.parsed.y.toLocaleString() + ' ر.ع';
+                                    }
+                                    return label;
+                                }
+                            },
+                            bodyFont: {
+                                family: 'Tajawal'
+                            },
+                            titleFont: {
+                                family: 'Tajawal'
+                            }
+                        }
+                    }
+                }
+            };
+            
+            const roiCtx = document.getElementById('roiChart').getContext('2d');
+            new Chart(roiCtx, roiConfig);
+        });
+    </script>
+</body>
+</html>
